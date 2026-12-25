@@ -1,0 +1,6 @@
+{
+  "name": "ChessVision AI",
+  "description": "Offline-first chess analysis workbench, screenshot board detector, floating assistant, and complete Android Studio Kotlin/Jetpack Compose project generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

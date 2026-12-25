@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChessVision AI</string>
+    <string name="overlay_channel_name">Suzuvchi yordamchi</string>
+    <string name="overlay_notification_title">ChessVision AI faol</string>
+    <string name="overlay_notification_text">Mahalliy mashq yordamchisi ishlamoqda. To‘xtatish uchun STOP tugmasini bosing.</string>
+    <string name="board_found">Shaxmat taxtasi muvaffaqiyatli aniqlandi!</string>
+    <string name="board_not_found">Shaxmat taxtasi topilmadi. Iltimos, shaxmat taxtasini oching.</string>
+    <string name="color_selection_question">Qaysi tomonda o‘ynayapsiz?</string>
+    <string name="side_white">Oq</string>
+    <string name="side_black">Qora</string>
+    <string name="action_start">START</string>
+    <string name="action_stop">STOP</string>
+    <string name="action_settings">SOZLAMALAR</string>
+    <string name="action_status">HOLAT</string>
+</resources>

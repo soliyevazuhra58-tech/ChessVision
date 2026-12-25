@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChessVision AI</string>
+    <string name="overlay_channel_name">Floating Assistant</string>
+    <string name="overlay_notification_title">ChessVision AI is active</string>
+    <string name="overlay_notification_text">Local practice assistant running. Tap STOP to release screen capture.</string>
+    <string name="board_found">Chessboard detected successfully!</string>
+    <string name="board_not_found">No chessboard found. Please open a chessboard.</string>
+    <string name="color_selection_question">Which side are you playing?</string>
+    <string name="side_white">White</string>
+    <string name="side_black">Black</string>
+    <string name="action_start">START</string>
+    <string name="action_stop">STOP</string>
+    <string name="action_settings">SETTINGS</string>
+    <string name="action_status">STATUS</string>
+</resources>

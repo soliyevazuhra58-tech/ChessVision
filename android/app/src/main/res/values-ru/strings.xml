@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ChessVision AI</string>
+    <string name="overlay_channel_name">Плавающий ассистент</string>
+    <string name="overlay_notification_title">ChessVision AI активен</string>
+    <string name="overlay_notification_text">Локальный ассистент запущен. Нажмите СТОП для остановки захвата экрана.</string>
+    <string name="board_found">Шахматная доска успешно обнаружена!</string>
+    <string name="board_not_found">Шахматная доска не найдена. Пожалуйста, откройте шахматную доску.</string>
+    <string name="color_selection_question">За какую сторону вы играете?</string>
+    <string name="side_white">Белые</string>
+    <string name="side_black">Чёрные</string>
+    <string name="action_start">СТАРТ</string>
+    <string name="action_stop">СТОП</string>
+    <string name="action_settings">НАСТРОЙКИ</string>
+    <string name="action_status">СТАТУС</string>
+</resources>
